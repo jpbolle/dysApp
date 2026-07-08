@@ -1,0 +1,51 @@
+/* ============================================================
+   DactyloDys — FEUILLE DE STYLE (CSS)
+   Ce fichier contrôle l'APPARENCE de la page :
+   couleurs, polices, espacements, animations...
+   ============================================================ */
+
+/* Styles de base configurés pour l'accessibilité cognitive */
+body {
+    font-family: 'Verdana', Geneva, Tahoma, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+/* Classes personnalisables pour les réglages dyslexie */
+.font-verdana {
+    font-family: 'Verdana', Geneva, Tahoma, sans-serif !important;
+}
+.font-opendys {
+    font-family: 'Comic Sans MS', 'Dyslexic', cursive, sans-serif !important;
+}
+
+/* Surlignage d'erreur interactif et doux pour les yeux */
+.error-word {
+    border-bottom: 3px wavy #ef4444;
+    background-color: rgba(239, 68, 68, 0.08);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 1px 2px;
+    border-radius: 2px;
+    display: inline-block;
+}
+.error-word:hover {
+    background-color: rgba(239, 68, 68, 0.18);
+    border-bottom-width: 4px;
+}
+
+/* Effet focus épuré */
+.focus-ring:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+/* Animation douce */
+.fade-in {
+    animation: fadeIn 0.3s ease-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}

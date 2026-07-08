@@ -1,0 +1,7 @@
+# Clés API locales — ne jamais publier
+env.js
+.env
+
+# Configuration locale de l'IDE / outils
+.claude/
+.DS_Store
